@@ -12,7 +12,7 @@
  * (see embedded-data-fields.txt), otherwise Qualtrics will not save it.
  */
 Qualtrics.SurveyEngine.addOnload(function () {
-  var APP_ORIGIN = "https://YOUR-APP.vercel.app"; // <- your Vercel URL, no trailing slash
+  var APP_ORIGIN = "https://ai-reliance-chatbot.vercel.app"; // <- your Vercel URL, no trailing slash
   var CHUNK_SIZE = 1000; // characters per chat_XX field
   var MAX_CHUNKS = 50; // must match the number of chat_XX fields in Survey Flow
 
