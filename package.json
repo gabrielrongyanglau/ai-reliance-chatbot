@@ -1,0 +1,25 @@
+{
+  "name": "ai-reliance-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice-phase chatbot for the AI Reliance and Persistence study (embedded in Qualtrics, deployed on Vercel)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --conditions=react-server --test \"tests/*.test.ts\""
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "openai": "7.69.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
